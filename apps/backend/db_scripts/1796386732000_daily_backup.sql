@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict x9ZcxG4Ihuv03wFdpZ7HlFL5yhbseuQICJqN40SbPAZ2LruTnO8yOZKHBFU1e2C
+\restrict dUStaIqv2OEUvtcCglTqKwuTyc9hPiVLVipRvkEaxAixMVXxtm9oEGMS1VoXvy3
 
 -- Dumped from database version 14.6 (Debian 14.6-1.pgdg110+1)
 -- Dumped by pg_dump version 18.7 (Ubuntu 18.7-1.pgdg26.04+5)
@@ -375,12 +375,12 @@ COPY public.learner ("learnerId", "firstName", "lastName", email, snatch, clean,
 219	john	zhao	johnzhao2612@gmail.com	90.00	120.00	110.00	120.00	200.00	180.00	85.00	1	zhaoj
 221	johm	zhao	johnzhao2003@icloud.com	90.00	138.00	120.00	120.00	200.00	170.00	95.00	1	zhaoj
 135	luka	homersham	lukahomersham@gmail.com	85.00	115.00	115.00	115.00	160.00	125.00	92.50	1	homershaml
-224	jeremy	manteiga	jeremymanteiga@gmail.com	105.00	133.00	128.00	128.00	180.00	155.00	106.00	1	manteigaj
 215	flynn	cunningham-beentjes	flynn.c.b@icloud.com	71.00	100.00	95.00	90.00	137.00	110.00	85.00	1	cunningham-beentjesf
 88	Luka	Homersham	Lukahomersham@gmail.com	85.00	110.00	110.00	110.00	160.00	0.00	0.00	1	homershaml
 46	Callan	Helms	callanhelms@gmail.com	120.00	153.00	170.00	153.00	250.00	200.00	145.00	1	helmsc
 67	Kiri	Calvert	kiri.calvert@live.com	45.00	60.00	60.00	60.00	90.00	80.00	55.00	1	calvertk
 66	Patrick	Cloughley	patricksefocloughley11@gmail.com	40.00	52.00	52.00	52.00	60.00	50.00	50.00	1	cloughleyp
+224	jeremy	manteiga	jeremymanteiga@gmail.com	105.00	133.00	130.00	128.00	185.00	155.00	106.00	1	manteigaj
 \.
 
 
@@ -863,5 +863,5 @@ GRANT ALL ON SCHEMA public TO PUBLIC;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict x9ZcxG4Ihuv03wFdpZ7HlFL5yhbseuQICJqN40SbPAZ2LruTnO8yOZKHBFU1e2C
+\unrestrict dUStaIqv2OEUvtcCglTqKwuTyc9hPiVLVipRvkEaxAixMVXxtm9oEGMS1VoXvy3
 
